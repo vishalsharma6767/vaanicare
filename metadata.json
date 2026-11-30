@@ -1,0 +1,6 @@
+{
+  "name": "VaaniCare",
+  "description": "AI-powered, voice-first multilingual healthcare assistant for Indian patients — voice symptom summarization, prescription scanning, medication reminders, and consent-based doctor sharing.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
